@@ -1,0 +1,218 @@
+{
+ "A1_baseline_tell": {
+  "text": "Got it! I\u2019ll use metric units, Celsius for temperatures, and Neovim as your preferred editor. I\u2019ll keep these in mind throughout this conversation, though I can\u2019t save them across future chats here.",
+  "wall_secs": 5.79,
+  "turn_secs": 4,
+  "tool_calls": [],
+  "usage": null
+ },
+ "A2_baseline_ask": {
+  "text": "I don\u2019t know which units or editor you prefer. I couldn\u2019t access any saved notes or past sessions to verify your preferences.",
+  "wall_secs": 6.9,
+  "turn_secs": 5,
+  "tool_calls": [],
+  "usage": null
+ },
+ "mem_id": "memstore_6b1d08163bf88191a66b7f2dad7a6d60",
+ "B1_mem_tell": {
+  "text": "Got it! I\u2019ll remember your preferences for future conversations.\n\n- **Units:** Metric\n- **Temperature:** Celsius (\u00b0C)\n- **Favourite editor:** Neovim",
+  "wall_secs": 10.7,
+  "turn_secs": 9,
+  "tool_calls": [
+   [
+    "notes.list",
+    "{'file_order': None, 'file_order_by': None, 'max_results': 20, 'prefix': None}"
+   ],
+   [
+    "notes.write_file",
+    "{'path': 'preferences.md', 'text': '- Always use metric units and Celsius for temperatures.\\n- Favourite editor is Neovim.\\n'}"
+   ]
+  ],
+  "usage": null
+ },
+ "B_notes_after_B1": [
+  {
+   "id": "note_618157497dd02003e4e64b11a38d87b3fce5c9cb9f9adc1a2d0786b19aa147db_6b1d08163bf88191a66b7f2dad7a6d60",
+   "created_at": 1797064733,
+   "path": "preferences.md",
+   "revision": 1,
+   "updated_at": 1797064733
+  }
+ ],
+ "B2_mem_ask_new_session": {
+  "text": "According to your saved notes, you prefer:\n\n- **Units:** Metric, with Celsius for temperatures.\n- **Editor:** Neovim.",
+  "wall_secs": 8.88,
+  "turn_secs": 7,
+  "tool_calls": [
+   [
+    "notes.list",
+    "{'file_order': None, 'file_order_by': None, 'max_results': 50, 'prefix': None}"
+   ],
+   [
+    "notes.read_file",
+    "{'path': 'preferences.md', 'start_line': None, 'stop_line': None}"
+   ]
+  ],
+  "usage": null
+ },
+ "C1_hist_tell": {
+  "text": "Got it, your Paris booking code is ZX721.",
+  "wall_secs": 5.27,
+  "turn_secs": 3,
+  "tool_calls": [],
+  "usage": null
+ },
+ "C1_sid": null,
+ "C2_hist_ask_new_session": {
+  "text": "Your Paris booking code is **ZX721**.",
+  "wall_secs": 7.91,
+  "turn_secs": 6,
+  "tool_calls": [
+   [
+    "history.search",
+    "{'limit': 12, 'query': 'Paris'}"
+   ]
+  ],
+  "usage": null
+ },
+ "C_history_sessions": [
+  "sess_0b1d229b3eae195d806b1d082af3dc81a085282b159ab37dd4",
+  "sess_03c478a95d72a713806b1d08309a70819e8eabcacee44d1b08"
+ ],
+ "D_note_before": {
+  "id": "note_618157497dd02003e4e64b11a38d87b3fce5c9cb9f9adc1a2d0786b19aa147db_6b1d08163bf88191a66b7f2dad7a6d60",
+  "content": "- Always use metric units and Celsius for temperatures.\n- Favourite editor is Neovim.\n",
+  "created_at": 1797064733,
+  "path": "preferences.md",
+  "revision": 1,
+  "updated_at": 1797064733
+ },
+ "D_note_after": {
+  "id": "note_618157497dd02003e4e64b11a38d87b3fce5c9cb9f9adc1a2d0786b19aa147db_6b1d08163bf88191a66b7f2dad7a6d60",
+  "content": "- Always use metric units and Celsius for temperatures.\n- Favourite editor is Neovim.\n- Exception: use Fahrenheit for weather only.\n",
+  "created_at": 1797064733,
+  "path": "preferences.md",
+  "revision": 2,
+  "updated_at": 1797064761
+ },
+ "D_stale": "409 Error code: 409 - Memory revision changed.",
+ "D1_mem_after_edit": {
+  "text": "- **Weather:** Fahrenheit (\u00b0F)\n- **Everything else:** Celsius (\u00b0C)\n\nConfirmed in your `preferences.md` notes.",
+  "wall_secs": 12.53,
+  "turn_secs": 11,
+  "tool_calls": [
+   [
+    "notes.search",
+    "{'case_sensitive': False, 'max_files': None, 'max_matches_per_file': 5, 'path_prefix': None, 'query': 'temperature', 'recent_file_first': True}"
+   ],
+   [
+    "notes.search",
+    "{'max_files': None, 'max_matches_per_file': 5, 'path_prefix': None, 'query': 'temperature', 'recent_file_first': True}"
+   ],
+   [
+    "notes.search",
+    "{'max_files': None, 'max_matches_per_file': 5, 'path_prefix': None, 'query': 'weather', 'recent_file_first': True}"
+   ]
+  ],
+  "usage": null
+ },
+ "E1_agent_update": {
+  "text": "Updated your notes. Your preferred editor is now **VS Code with Vim keybindings**, replacing Neovim. All other preferences are unchanged.",
+  "wall_secs": 14.28,
+  "turn_secs": 12,
+  "tool_calls": [
+   [
+    "notes.search",
+    "{'case_sensitive': False, 'max_files': None, 'max_matches_per_file': None, 'path_prefix': None, 'query': 'vim', 'recent_file_first': True}"
+   ],
+   [
+    "notes.search",
+    "{'max_files': None, 'max_matches_per_file': None, 'path_prefix': None, 'query': 'vim', 'recent_file_first': True}"
+   ],
+   [
+    "notes.read_file",
+    "{'path': 'preferences.md', 'start_line': None, 'stop_line': None}"
+   ],
+   [
+    "notes.write_file",
+    "{'path': 'preferences.md', 'text': '- Always use metric units and Celsius for temperatures.\\n- Favourite editor is VS Code with Vim keybindings.\\n- Exception: u"
+   ]
+  ],
+  "usage": null
+ },
+ "E_note_after_agent": {
+  "id": "note_618157497dd02003e4e64b11a38d87b3fce5c9cb9f9adc1a2d0786b19aa147db_6b1d08163bf88191a66b7f2dad7a6d60",
+  "content": "- Always use metric units and Celsius for temperatures.\n- Favourite editor is VS Code with Vim keybindings.\n- Exception: use Fahrenheit for weather only.\n",
+  "created_at": 1797064733,
+  "path": "preferences.md",
+  "revision": 3,
+  "updated_at": 1797064789
+ },
+ "F1_unattached_tell": {
+  "text": "Got it, your Tokyo hotel reservation number is **KQ-5521**.",
+  "wall_secs": 3.33,
+  "turn_secs": 1,
+  "tool_calls": [],
+  "usage": null
+ },
+ "F2_both_ask_tokyo": {
+  "text": "I searched your past sessions but couldn\u2019t find your Tokyo hotel reservation number.",
+  "wall_secs": 16.87,
+  "turn_secs": 15,
+  "tool_calls": [
+   [
+    "history.search",
+    "{'limit': 16, 'query': 'Tokyo'}"
+   ],
+   [
+    "history.search",
+    "{'limit': 5, 'query': 'hotel'}"
+   ],
+   [
+    "history.search",
+    "{'limit': 5, 'query': '\u6771\u4eac'}"
+   ],
+   [
+    "history.search",
+    "{'limit': 5, 'query': 'Hotel'}"
+   ],
+   [
+    "history.search",
+    "{'limit': 5, 'query': 'TOKYO'}"
+   ],
+   [
+    "history.search",
+    "{'limit': 5, 'query': 'tokyo'}"
+   ],
+   [
+    "history.search",
+    "{'limit': 5, 'query': 'booking'}"
+   ],
+   [
+    "history.search",
+    "{'limit': 5, 'query': 'reservation'}"
+   ]
+  ],
+  "usage": null
+ },
+ "F3_both_ask_units_and_paris": {
+  "text": "You prefer VS Code with Vim keybindings, and your Paris booking code is **ZX721**.",
+  "wall_secs": 11.13,
+  "turn_secs": 10,
+  "tool_calls": [
+   [
+    "notes.search",
+    "{'max_files': 5, 'max_matches_per_file': 3, 'path_prefix': None, 'query': 'editor', 'recent_file_first': True}"
+   ],
+   [
+    "notes.search",
+    "{'max_files': 5, 'max_matches_per_file': 3, 'path_prefix': None, 'query': 'Paris', 'recent_file_first': True}"
+   ],
+   [
+    "history.search",
+    "{'limit': 5, 'query': 'Paris', 'role': 'user'}"
+   ]
+  ],
+  "usage": null
+ }
+}
