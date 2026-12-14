@@ -2,7 +2,7 @@
 
 Companion code for my Medium post **"How to Give an OpenAI Agents API Agent Memory and History Across Sessions in Python"**.
 
-📖 **Blog post:** Pending review on Towards AI (link will be added once live). Meanwhile, find all my posts at [medium.com/@pwaykos1](https://medium.com/@pwaykos1).
+📖 **Blog post:** [How to Give an OpenAI Agents API Agent Memory and History Across Sessions in Python](https://pub.towardsai.net/how-to-give-an-openai-agents-api-agent-memory-and-history-across-sessions-in-python-31245e379c19) (Towards AI).
 
 The beta OpenAI Agents API has two built-in tools, `memory` and `history`. Memory is a store of editable text notes with a path and a revision number. History is a searchable store of messages from every session you attach to it. This repo runs 8 live experiments that show what a brand new session can and cannot remember.
 
